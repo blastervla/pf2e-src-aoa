@@ -1,0 +1,1228 @@
+{
+  "resources": [
+    {
+      "id": "rusty_mae__aoa3_",
+      "name": "Rusty Mae",
+      "path": "resources/monster_rusty_mae_aoa3.rpg",
+      "updated_at": "2026-04-15T14:12:58.503190"
+    },
+    {
+      "id": "gourd_home__aoa3_",
+      "name": "Gourd Home",
+      "path": "resources/item_gourd_home_aoa3.rpg",
+      "updated_at": "2026-04-20T18:19:33.437691+00:00"
+    },
+    {
+      "id": "lesser_peshspine_grenade__aoa5_",
+      "name": "Lesser Peshspine Grenade",
+      "path": "resources/item_lesser_peshspine_grenade_aoa5.rpg",
+      "updated_at": "2026-04-20T18:19:33.446291+00:00"
+    },
+    {
+      "id": "dragonstorm_fire_giant__aoa6_",
+      "name": "Dragonstorm Fire Giant",
+      "path": "resources/monster_dragonstorm_fire_giant_aoa6.rpg",
+      "updated_at": "2026-04-15T14:12:59.049644"
+    },
+    {
+      "id": "renali__aoa1_",
+      "name": "Renali",
+      "path": "resources/monster_renali_aoa1.rpg",
+      "updated_at": "2026-04-15T14:12:58.152385"
+    },
+    {
+      "id": "promise_guard__aoa6_",
+      "name": "Promise Guard",
+      "path": "resources/monster_promise_guard_aoa6.rpg",
+      "updated_at": "2026-04-15T14:12:59.049644"
+    },
+    {
+      "id": "hellknight_historian__aoa0_",
+      "name": "Hellknight Historian",
+      "path": "resources/background_hellknight_historian_aoa0.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "ancestral_echoing__aoa4_",
+      "name": "Ancestral Echoing",
+      "path": "resources/item_ancestral_echoing_aoa4.rpg",
+      "updated_at": "2026-04-20T18:19:33.438129+00:00"
+    },
+    {
+      "id": "skeletal_hellknight__aoa1_",
+      "name": "Skeletal Hellknight",
+      "path": "resources/monster_skeletal_hellknight_aoa1.rpg",
+      "updated_at": "2026-04-15T14:12:58.152385"
+    },
+    {
+      "id": "feat_tiller_s_drive__aoa3_",
+      "name": "Tiller's Drive",
+      "path": "resources/feat_tiller_s_drive_aoa3.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "aiudara_wraith__aoa6_",
+      "name": "Aiudara Wraith",
+      "path": "resources/monster_aiudara_wraith_aoa6.rpg",
+      "updated_at": "2026-04-15T14:12:59.049644"
+    },
+    {
+      "id": "aoa6",
+      "name": "source_aoa6",
+      "path": "resources/source_source_aoa6.rpg",
+      "updated_at": "2026-03-23T01:11:35.851311"
+    },
+    {
+      "id": "lesser_manifestation_of_dahak__aoa6_",
+      "name": "Lesser Manifestation of Dahak",
+      "path": "resources/monster_lesser_manifestation_of_dahak_aoa6.rpg",
+      "updated_at": "2026-04-15T14:12:59.049644"
+    },
+    {
+      "id": "join_pasts__aoa3_",
+      "name": "Join Pasts",
+      "path": "resources/spell_join_pasts_aoa3.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "emaliza_zandivar__aoa6_",
+      "name": "Emaliza Zandivar",
+      "path": "resources/monster_emaliza_zandivar_aoa6.rpg",
+      "updated_at": "2026-04-15T14:12:59.049644"
+    },
+    {
+      "id": "forgotten_lines__aoa3_",
+      "name": "Forgotten Lines",
+      "path": "resources/spell_forgotten_lines_aoa3.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "animated_dragonstorm__aoa6_",
+      "name": "Animated Dragonstorm",
+      "path": "resources/monster_animated_dragonstorm_aoa6.rpg",
+      "updated_at": "2026-04-15T14:12:59.049644"
+    },
+    {
+      "id": "feat_garden_path__aoa3_",
+      "name": "Garden Path",
+      "path": "resources/feat_garden_path_aoa3.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "mialari_docur__aoa3_",
+      "name": "Mialari Docur",
+      "path": "resources/monster_mialari_docur_aoa3.rpg",
+      "updated_at": "2026-04-15T14:12:58.503190"
+    },
+    {
+      "id": "hellcrown__aoa1_",
+      "name": "Hellcrown",
+      "path": "resources/monster_hellcrown_aoa1.rpg",
+      "updated_at": "2026-04-15T14:12:58.152385"
+    },
+    {
+      "id": "scarlet_triad_sneak__aoa3_",
+      "name": "Scarlet Triad Sneak",
+      "path": "resources/monster_scarlet_triad_sneak_aoa3.rpg",
+      "updated_at": "2026-04-15T14:12:58.503190"
+    },
+    {
+      "id": "feat_zephyr_guard_dedication__aoa5_",
+      "name": "Zephyr Guard Dedication",
+      "path": "resources/feat_zephyr_guard_dedication_aoa5.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "scarlet_triad_thug__aoa3_",
+      "name": "Scarlet Triad Thug",
+      "path": "resources/monster_scarlet_triad_thug_aoa3.rpg",
+      "updated_at": "2026-04-15T14:12:58.503190"
+    },
+    {
+      "id": "mengkare__aoa6_",
+      "name": "Mengkare",
+      "path": "resources/monster_mengkare_aoa6.rpg",
+      "updated_at": "2026-04-15T14:12:59.049644"
+    },
+    {
+      "id": "droskari_disciple__aoa4_",
+      "name": "Droskari Disciple",
+      "path": "resources/background_droskari_disciple_aoa4.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "truth_seeker__aoa0_",
+      "name": "Truth Seeker",
+      "path": "resources/background_truth_seeker_aoa0.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "feat_bellflower_dedication__aoa3_",
+      "name": "Bellflower Dedication",
+      "path": "resources/feat_bellflower_dedication_aoa3.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "flawed_orb_of_gold_dragonkind__aoa6_",
+      "name": "Flawed Orb of Gold Dragonkind",
+      "path": "resources/item_flawed_orb_of_gold_dragonkind_aoa6.rpg",
+      "updated_at": "2026-04-20T18:19:33.448463+00:00"
+    },
+    {
+      "id": "hezle__aoa2_",
+      "name": "Hezle",
+      "path": "resources/monster_hezle_aoa2.rpg",
+      "updated_at": "2026-04-15T14:12:58.325305"
+    },
+    {
+      "id": "voz_lirayne__aoa1_",
+      "name": "Voz Lirayne",
+      "path": "resources/monster_voz_lirayne_aoa1.rpg",
+      "updated_at": "2026-04-15T14:12:58.152385"
+    },
+    {
+      "id": "grippli_archer__aoa2_",
+      "name": "Grippli Archer",
+      "path": "resources/monster_grippli_archer_aoa2.rpg",
+      "updated_at": "2026-04-15T14:12:58.325305"
+    },
+    {
+      "id": "tireless_worker__aoa4_",
+      "name": "Tireless Worker",
+      "path": "resources/spell_tireless_worker_aoa4.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "uri_zandivar__aoa5_",
+      "name": "Uri Zandivar",
+      "path": "resources/monster_uri_zandivar_aoa5.rpg",
+      "updated_at": "2026-04-15T14:12:58.873049"
+    },
+    {
+      "id": "greater_peshspine_grenade__aoa5_",
+      "name": "Greater Peshspine Grenade",
+      "path": "resources/item_greater_peshspine_grenade_aoa5.rpg",
+      "updated_at": "2026-04-20T18:19:33.447098+00:00"
+    },
+    {
+      "id": "corrupt_guard__aoa4_",
+      "name": "Corrupt Guard",
+      "path": "resources/monster_corrupt_guard_aoa4.rpg",
+      "updated_at": "2026-04-15T14:12:58.687925"
+    },
+    {
+      "id": "false_death__aoa5_",
+      "name": "False Death",
+      "path": "resources/item_false_death_aoa5.rpg",
+      "updated_at": "2026-04-20T18:19:33.442618+00:00"
+    },
+    {
+      "id": "teyam_ishtori__aoa5_",
+      "name": "Teyam Ishtori",
+      "path": "resources/monster_teyam_ishtori_aoa5.rpg",
+      "updated_at": "2026-04-15T14:12:58.873049"
+    },
+    {
+      "id": "bellflower_tiller__aoa3_",
+      "name": "Bellflower Tiller",
+      "path": "resources/archetype_bellflower_tiller_aoa3.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "kralgurn__aoa4_",
+      "name": "Kralgurn",
+      "path": "resources/monster_kralgurn_aoa4.rpg",
+      "updated_at": "2026-04-15T14:12:58.687925"
+    },
+    {
+      "id": "moderate_peshspine_grenade__aoa5_",
+      "name": "Moderate Peshspine Grenade",
+      "path": "resources/item_moderate_peshspine_grenade_aoa5.rpg",
+      "updated_at": "2026-04-20T18:19:33.446664+00:00"
+    },
+    {
+      "id": "frenzy_oil__aoa5_",
+      "name": "Frenzy Oil",
+      "path": "resources/item_frenzy_oil_aoa5.rpg",
+      "updated_at": "2026-04-20T18:19:33.443360+00:00"
+    },
+    {
+      "id": "racharak__aoa2_",
+      "name": "Racharak",
+      "path": "resources/monster_racharak_aoa2.rpg",
+      "updated_at": "2026-04-15T14:12:58.325305"
+    },
+    {
+      "id": "ishti__aoa5_",
+      "name": "Ishti",
+      "path": "resources/monster_ishti_aoa5.rpg",
+      "updated_at": "2026-04-15T14:12:58.873049"
+    },
+    {
+      "id": "remnant_of_barzillai__aoa3_",
+      "name": "Remnant of Barzillai",
+      "path": "resources/monster_remnant_of_barzillai_aoa3.rpg",
+      "updated_at": "2026-04-15T14:12:58.503190"
+    },
+    {
+      "id": "nolly_peltry__aoa3_",
+      "name": "Nolly Peltry",
+      "path": "resources/monster_nolly_peltry_aoa3.rpg",
+      "updated_at": "2026-04-15T14:12:58.503190"
+    },
+    {
+      "id": "aluum_charm__aoa5_",
+      "name": "Aluum Charm",
+      "path": "resources/item_aluum_charm_aoa5.rpg",
+      "updated_at": "2026-04-20T18:19:33.441672+00:00"
+    },
+    {
+      "id": "reputation_seeker__aoa0_",
+      "name": "Reputation Seeker",
+      "path": "resources/background_reputation_seeker_aoa0.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "ilssrah_embermead__aoa4_",
+      "name": "Ilssrah Embermead",
+      "path": "resources/monster_ilssrah_embermead_aoa4.rpg",
+      "updated_at": "2026-04-15T14:12:58.687925"
+    },
+    {
+      "id": "feat_tweak_appearances__aoa3_",
+      "name": "Tweak Appearances",
+      "path": "resources/feat_tweak_appearances_aoa3.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "vaklish__aoa3_",
+      "name": "Vaklish",
+      "path": "resources/monster_vaklish_aoa3.rpg",
+      "updated_at": "2026-04-15T14:12:58.503190"
+    },
+    {
+      "id": "charau_ka_dragon_priest__aoa2_",
+      "name": "Charau-ka Dragon Priest",
+      "path": "resources/monster_charau_ka_dragon_priest_aoa2.rpg",
+      "updated_at": "2026-04-15T14:12:58.325305"
+    },
+    {
+      "id": "cinderclaw_gauntlet__aoa1_",
+      "name": "Cinderclaw Gauntlet",
+      "path": "resources/item_cinderclaw_gauntlet_aoa1.rpg",
+      "updated_at": "2026-04-20T18:19:33.430506+00:00"
+    },
+    {
+      "id": "feat_superior_sight__aoa6_",
+      "name": "Superior Sight",
+      "path": "resources/feat_superior_sight_aoa6.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "spiritbound_aluum__aoa5_",
+      "name": "Spiritbound Aluum",
+      "path": "resources/monster_spiritbound_aluum_aoa5.rpg",
+      "updated_at": "2026-04-15T14:12:58.873049"
+    },
+    {
+      "id": "skorp__aoa1_",
+      "name": "Skorp",
+      "path": "resources/monster_skorp_aoa1.rpg",
+      "updated_at": "2026-04-15T14:12:58.152385"
+    },
+    {
+      "id": "dalos__aoa4_",
+      "name": "Dalos",
+      "path": "resources/monster_dalos_aoa4.rpg",
+      "updated_at": "2026-04-15T14:12:58.687925"
+    },
+    {
+      "id": "major_peshspine_grenade__aoa5_",
+      "name": "Major Peshspine Grenade",
+      "path": "resources/item_major_peshspine_grenade_aoa5.rpg",
+      "updated_at": "2026-04-20T18:19:33.447494+00:00"
+    },
+    {
+      "id": "soulbound_ruin__aoa4_",
+      "name": "Soulbound Ruin",
+      "path": "resources/monster_soulbound_ruin_aoa4.rpg",
+      "updated_at": "2026-04-15T14:12:58.687925"
+    },
+    {
+      "id": "aiudara_seeker__aoa6_",
+      "name": "Aiudara Seeker",
+      "path": "resources/background_aiudara_seeker_aoa6.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "scarlet_triad_boss__aoa5_",
+      "name": "Scarlet Triad Boss",
+      "path": "resources/monster_scarlet_triad_boss_aoa5.rpg",
+      "updated_at": "2026-04-15T14:12:58.873049"
+    },
+    {
+      "id": "vazgorlu__aoa6_",
+      "name": "Vazgorlu",
+      "path": "resources/monster_vazgorlu_aoa6.rpg",
+      "updated_at": "2026-04-15T14:12:59.049644"
+    },
+    {
+      "id": "oblivion_essence__aoa5_",
+      "name": "Oblivion Essence",
+      "path": "resources/item_oblivion_essence_aoa5.rpg",
+      "updated_at": "2026-04-20T18:19:33.445206+00:00"
+    },
+    {
+      "id": "xevalorg__aoa4_",
+      "name": "Xevalorg",
+      "path": "resources/monster_xevalorg_aoa4.rpg",
+      "updated_at": "2026-04-15T14:12:58.687925"
+    },
+    {
+      "id": "eye_of_the_wise__aoa3_",
+      "name": "Eye of the Wise",
+      "path": "resources/item_eye_of_the_wise_aoa3.rpg",
+      "updated_at": "2026-04-20T18:19:33.436953+00:00"
+    },
+    {
+      "id": "immortal_ichor__aoa5_",
+      "name": "Immortal Ichor",
+      "path": "resources/monster_immortal_ichor_aoa5.rpg",
+      "updated_at": "2026-04-15T14:12:58.873049"
+    },
+    {
+      "id": "alak_stagram__aoa1_",
+      "name": "Alak Stagram",
+      "path": "resources/monster_alak_stagram_aoa1.rpg",
+      "updated_at": "2026-04-15T14:12:58.152385"
+    },
+    {
+      "id": "electrified_crystal_ward__aoa4_",
+      "name": "Electrified Crystal Ward",
+      "path": "resources/spell_electrified_crystal_ward_aoa4.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "manifestation_of_dahak__aoa6_",
+      "name": "Manifestation of Dahak",
+      "path": "resources/monster_manifestation_of_dahak_aoa6.rpg",
+      "updated_at": "2026-04-15T14:12:59.049644"
+    },
+    {
+      "id": "bida__aoa2_",
+      "name": "Bida",
+      "path": "resources/monster_bida_aoa2.rpg",
+      "updated_at": "2026-04-15T14:12:58.325305"
+    },
+    {
+      "id": "zephyr_guard__aoa5_",
+      "name": "Zephyr Guard",
+      "path": "resources/monster_zephyr_guard_aoa5.rpg",
+      "updated_at": "2026-04-15T14:12:58.873049"
+    },
+    {
+      "id": "grauladon__aoa1_",
+      "name": "Grauladon",
+      "path": "resources/monster_grauladon_aoa1.rpg",
+      "updated_at": "2026-04-15T14:12:58.152385"
+    },
+    {
+      "id": "carnivorous_crystal__aoa4_",
+      "name": "Carnivorous Crystal",
+      "path": "resources/monster_carnivorous_crystal_aoa4.rpg",
+      "updated_at": "2026-04-15T14:12:58.687925"
+    },
+    {
+      "id": "xotanispawn__aoa5_",
+      "name": "Xotanispawn",
+      "path": "resources/monster_xotanispawn_aoa5.rpg",
+      "updated_at": "2026-04-15T14:12:58.873049"
+    },
+    {
+      "id": "laslunn__aoa3_",
+      "name": "Laslunn",
+      "path": "resources/monster_laslunn_aoa3.rpg",
+      "updated_at": "2026-04-15T14:12:58.503190"
+    },
+    {
+      "id": "kelda_halrig__aoa4_",
+      "name": "Kelda Halrig",
+      "path": "resources/monster_kelda_halrig_aoa4.rpg",
+      "updated_at": "2026-04-15T14:12:58.687925"
+    },
+    {
+      "id": "anima_invocation_modified__aoa6_",
+      "name": "Anima Invocation (Modified)",
+      "path": "resources/spell_anima_invocation_modified_aoa6.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "scarlet_triad_sniper__aoa3_",
+      "name": "Scarlet Triad Sniper",
+      "path": "resources/monster_scarlet_triad_sniper_aoa3.rpg",
+      "updated_at": "2026-04-15T14:12:58.503190"
+    },
+    {
+      "id": "barushak_il_varashma__aoa3_",
+      "name": "Barushak Il-varashma",
+      "path": "resources/monster_barushak_il_varashma_aoa3.rpg",
+      "updated_at": "2026-04-15T14:12:58.503190"
+    },
+    {
+      "id": "feat_aura_of_unbreakable_virtue__aoa6_",
+      "name": "Aura of Unbreakable Virtue",
+      "path": "resources/feat_aura_of_unbreakable_virtue_aoa6.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "addlebrain__aoa3_",
+      "name": "Addlebrain",
+      "path": "resources/item_addlebrain_aoa3.rpg",
+      "updated_at": "2026-04-20T18:19:33.433875+00:00"
+    },
+    {
+      "id": "saggorak_poltergeist__aoa4_",
+      "name": "Saggorak Poltergeist",
+      "path": "resources/monster_saggorak_poltergeist_aoa4.rpg",
+      "updated_at": "2026-04-15T14:12:58.687925"
+    },
+    {
+      "id": "inizra_arumelo__aoa6_",
+      "name": "Inizra Arumelo",
+      "path": "resources/monster_inizra_arumelo_aoa6.rpg",
+      "updated_at": "2026-04-15T14:12:59.049644"
+    },
+    {
+      "id": "feat_cut_the_bonds__aoa3_",
+      "name": "Cut the Bonds",
+      "path": "resources/feat_cut_the_bonds_aoa3.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_armor_rune_shifter__aoa4_",
+      "name": "Armor Rune Shifter",
+      "path": "resources/feat_armor_rune_shifter_aoa4.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "aoa1",
+      "name": "source_aoa1",
+      "path": "resources/source_source_aoa1.rpg",
+      "updated_at": "2026-03-23T01:11:35.851311"
+    },
+    {
+      "id": "aoa0",
+      "name": "source_aoa0",
+      "path": "resources/source_source_aoa0.rpg",
+      "updated_at": "2026-03-23T01:11:35.851311"
+    },
+    {
+      "id": "crucidaemon__aoa5_",
+      "name": "Crucidaemon",
+      "path": "resources/monster_crucidaemon_aoa5.rpg",
+      "updated_at": "2026-04-15T14:12:58.873049"
+    },
+    {
+      "id": "silvers_refrain__aoa3_",
+      "name": "Silver's Refrain",
+      "path": "resources/spell_silver_s_refrain_aoa3.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "lazurite_infused_stone_golem__aoa4_",
+      "name": "Lazurite-infused Stone Golem",
+      "path": "resources/monster_lazurite_infused_stone_golem_aoa4.rpg",
+      "updated_at": "2026-04-15T14:12:58.687925"
+    },
+    {
+      "id": "dragon_s_eye_charm__aoa2_",
+      "name": "Dragon's Eye Charm",
+      "path": "resources/item_dragon_s_eye_charm_aoa2.rpg",
+      "updated_at": "2026-04-20T18:19:33.431786+00:00"
+    },
+    {
+      "id": "bshez_sand_claws_shak__aoa5_",
+      "name": "Bshez \"Sand Claws\" Shak",
+      "path": "resources/monster_bshez_sand_claws_shak_aoa5.rpg",
+      "updated_at": "2026-04-15T14:12:58.873049"
+    },
+    {
+      "id": "feat_reveal_machinations__aoa3_",
+      "name": "Reveal Machinations",
+      "path": "resources/feat_reveal_machinations_aoa3.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_efficient_alchemy__aoa6_",
+      "name": "Efficient Alchemy",
+      "path": "resources/feat_efficient_alchemy_aoa6.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "rinnarv_bontimar__aoa6_",
+      "name": "Rinnarv Bontimar",
+      "path": "resources/monster_rinnarv_bontimar_aoa6.rpg",
+      "updated_at": "2026-04-15T14:12:59.049644"
+    },
+    {
+      "id": "living_sap__aoa2_",
+      "name": "Living Sap",
+      "path": "resources/monster_living_sap_aoa2.rpg",
+      "updated_at": "2026-04-15T14:12:58.325305"
+    },
+    {
+      "id": "touched_by_dahak__aoa6_",
+      "name": "Touched by Dahak",
+      "path": "resources/background_touched_by_dahak_aoa6.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "bloodbane__aoa4_",
+      "name": "Bloodbane",
+      "path": "resources/item_bloodbane_aoa4.rpg",
+      "updated_at": "2026-04-20T18:19:33.438629+00:00"
+    },
+    {
+      "id": "ekujae_guardian__aoa2_",
+      "name": "Ekujae Guardian",
+      "path": "resources/monster_ekujae_guardian_aoa2.rpg",
+      "updated_at": "2026-04-15T14:12:58.325305"
+    },
+    {
+      "id": "feat_silver_s_refrain__aoa3_",
+      "name": "Silver's Refrain",
+      "path": "resources/feat_silver_s_refrain_aoa3.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "hermean_mutant__aoa6_",
+      "name": "Hermean Mutant",
+      "path": "resources/monster_hermean_mutant_aoa6.rpg",
+      "updated_at": "2026-04-15T14:12:59.049644"
+    },
+    {
+      "id": "one_eye_amnin__aoa3_",
+      "name": "One-eye Amnin",
+      "path": "resources/monster_one_eye_amnin_aoa3.rpg",
+      "updated_at": "2026-04-15T14:12:58.503190"
+    },
+    {
+      "id": "haunting_vision__aoa0_",
+      "name": "Haunting Vision",
+      "path": "resources/background_haunting_vision_aoa0.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "forge_spurned__aoa4_",
+      "name": "Forge-spurned",
+      "path": "resources/monster_forge_spurned_aoa4.rpg",
+      "updated_at": "2026-04-15T14:12:58.687925"
+    },
+    {
+      "id": "feat_scarecrow__aoa3_",
+      "name": "Scarecrow",
+      "path": "resources/feat_scarecrow_aoa3.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "greater_bloodbane__aoa4_",
+      "name": "Greater Bloodbane",
+      "path": "resources/item_greater_bloodbane_aoa4.rpg",
+      "updated_at": "2026-04-20T18:19:33.439060+00:00"
+    },
+    {
+      "id": "feat_golden_body__aoa6_",
+      "name": "Golden Body",
+      "path": "resources/feat_golden_body_aoa6.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "kalavakus__aoa3_",
+      "name": "Kalavakus",
+      "path": "resources/monster_kalavakus_aoa3.rpg",
+      "updated_at": "2026-04-15T14:12:58.503190"
+    },
+    {
+      "id": "feat_false_faith__aoa4_",
+      "name": "False Faith",
+      "path": "resources/feat_false_faith_aoa4.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "calmont__aoa1_",
+      "name": "Calmont",
+      "path": "resources/monster_calmont_aoa1.rpg",
+      "updated_at": "2026-04-15T14:12:58.152385"
+    },
+    {
+      "id": "pactmasters_grace__aoa5_",
+      "name": "Pactmasters' Grace",
+      "path": "resources/item_pactmasters_grace_aoa5.rpg",
+      "updated_at": "2026-04-20T18:19:33.445766+00:00"
+    },
+    {
+      "id": "kin_warding__aoa4_",
+      "name": "Kin-warding",
+      "path": "resources/item_kin_warding_aoa4.rpg",
+      "updated_at": "2026-04-20T18:19:33.440304+00:00"
+    },
+    {
+      "id": "reforging_shield__aoa4_",
+      "name": "Reforging Shield",
+      "path": "resources/item_reforging_shield_aoa4.rpg",
+      "updated_at": "2026-04-20T18:19:33.440672+00:00"
+    },
+    {
+      "id": "feat_deadly_poison_weapon__aoa5_",
+      "name": "Deadly Poison Weapon",
+      "path": "resources/feat_deadly_poison_weapon_aoa5.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_different_worlds__aoa3_",
+      "name": "Different Worlds",
+      "path": "resources/feat_different_worlds_aoa3.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "precentor__aoa3_",
+      "name": "Precentor",
+      "path": "resources/monster_precentor_aoa3.rpg",
+      "updated_at": "2026-04-15T14:12:58.503190"
+    },
+    {
+      "id": "feat_secret_speech__aoa3_",
+      "name": "Secret Speech",
+      "path": "resources/feat_secret_speech_aoa3.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "bloody_blade_mercenary__aoa1_",
+      "name": "Bloody Blade Mercenary",
+      "path": "resources/monster_bloody_blade_mercenary_aoa1.rpg",
+      "updated_at": "2026-04-15T14:12:58.152385"
+    },
+    {
+      "id": "feat_bloodline_metamorphosis__aoa6_",
+      "name": "Bloodline Metamorphosis",
+      "path": "resources/feat_bloodline_metamorphosis_aoa6.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_weapon_rune_shifter__aoa4_",
+      "name": "Weapon-rune Shifter",
+      "path": "resources/feat_weapon_rune_shifter_aoa4.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_decry_thief__aoa5_",
+      "name": "Decry Thief",
+      "path": "resources/feat_decry_thief_aoa5.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "scarlet_triad_mage__aoa5_",
+      "name": "Scarlet Triad Mage",
+      "path": "resources/monster_scarlet_triad_mage_aoa5.rpg",
+      "updated_at": "2026-04-15T14:12:58.873049"
+    },
+    {
+      "id": "scarlet_triad_poisoner__aoa3_",
+      "name": "Scarlet Triad Poisoner",
+      "path": "resources/monster_scarlet_triad_poisoner_aoa3.rpg",
+      "updated_at": "2026-04-15T14:12:58.503190"
+    },
+    {
+      "id": "duergar_slave_lord__aoa4_",
+      "name": "Duergar Slave Lord",
+      "path": "resources/monster_duergar_slave_lord_aoa4.rpg",
+      "updated_at": "2026-04-15T14:12:58.687925"
+    },
+    {
+      "id": "dragonscale_amulet__aoa4_",
+      "name": "Dragonscale Amulet",
+      "path": "resources/item_dragonscale_amulet_aoa4.rpg",
+      "updated_at": "2026-04-20T18:19:33.439406+00:00"
+    },
+    {
+      "id": "feat_shaped_contaminant__aoa5_",
+      "name": "Shaped Contaminant",
+      "path": "resources/feat_shaped_contaminant_aoa5.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_unfazed_assessment__aoa5_",
+      "name": "Unfazed Assessment",
+      "path": "resources/feat_unfazed_assessment_aoa5.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "exchange_image__aoa3_",
+      "name": "Exchange Image",
+      "path": "resources/spell_exchange_image_aoa3.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "tarrasque__aoa6_",
+      "name": "Tarrasque",
+      "path": "resources/monster_tarrasque_aoa6.rpg",
+      "updated_at": "2026-04-15T14:12:59.049644"
+    },
+    {
+      "id": "zuferian__aoa4_",
+      "name": "Zuferian",
+      "path": "resources/monster_zuferian_aoa4.rpg",
+      "updated_at": "2026-04-15T14:12:58.687925"
+    },
+    {
+      "id": "feat_simple_crystal_magic__aoa4_",
+      "name": "Simple Crystal Magic",
+      "path": "resources/feat_simple_crystal_magic_aoa4.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "candlarons_echo__aoa6_",
+      "name": "Candlaron's Echo",
+      "path": "resources/monster_candlaron_s_echo_aoa6.rpg",
+      "updated_at": "2026-04-15T14:12:59.049644"
+    },
+    {
+      "id": "aluum_enforcer__aoa5_",
+      "name": "Aluum Enforcer",
+      "path": "resources/monster_aluum_enforcer_aoa5.rpg",
+      "updated_at": "2026-04-15T14:12:58.873049"
+    },
+    {
+      "id": "nethysian_bulwark__aoa5_",
+      "name": "Nethysian Bulwark",
+      "path": "resources/item_nethysian_bulwark_aoa5.rpg",
+      "updated_at": "2026-04-20T18:19:33.444784+00:00"
+    },
+    {
+      "id": "xotani__aoa6_",
+      "name": "Xotani",
+      "path": "resources/monster_xotani_aoa6.rpg",
+      "updated_at": "2026-04-15T14:12:59.049644"
+    },
+    {
+      "id": "malarunk__aoa1_",
+      "name": "Malarunk",
+      "path": "resources/monster_malarunk_aoa1.rpg",
+      "updated_at": "2026-04-15T14:12:58.152385"
+    },
+    {
+      "id": "doorwarden__aoa1_",
+      "name": "Doorwarden",
+      "path": "resources/monster_doorwarden_aoa1.rpg",
+      "updated_at": "2026-04-15T14:12:58.152385"
+    },
+    {
+      "id": "feat_pesh_skin__aoa5_",
+      "name": "Pesh Skin",
+      "path": "resources/feat_pesh_skin_aoa5.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "legendary_parents__aoa6_",
+      "name": "Legendary Parents",
+      "path": "resources/background_legendary_parents_aoa6.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "king_harral__aoa4_",
+      "name": "King Harral",
+      "path": "resources/monster_king_harral_aoa4.rpg",
+      "updated_at": "2026-04-15T14:12:58.687925"
+    },
+    {
+      "id": "apex_companion__aoa6_",
+      "name": "Apex Companion",
+      "path": "resources/spell_apex_companion_aoa6.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "graveshell__aoa1_",
+      "name": "Graveshell",
+      "path": "resources/monster_graveshell_aoa1.rpg",
+      "updated_at": "2026-04-15T14:12:58.152385"
+    },
+    {
+      "id": "aoa5",
+      "name": "source_aoa5",
+      "path": "resources/source_source_aoa5.rpg",
+      "updated_at": "2026-03-23T01:11:35.851311"
+    },
+    {
+      "id": "aoa4",
+      "name": "source_aoa4",
+      "path": "resources/source_source_aoa4.rpg",
+      "updated_at": "2026-03-23T01:11:35.851311"
+    },
+    {
+      "id": "out_of_towner__aoa0_",
+      "name": "Out-of-Towner",
+      "path": "resources/background_out_of_towner_aoa0.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "crystal_keeper__aoa4_",
+      "name": "Crystal Keeper",
+      "path": "resources/archetype_crystal_keeper_aoa4.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "dragonscarred_dead__aoa4_",
+      "name": "Dragonscarred Dead",
+      "path": "resources/monster_dragonscarred_dead_aoa4.rpg",
+      "updated_at": "2026-04-15T14:12:58.687925"
+    },
+    {
+      "id": "feat_enduring_debilitation__aoa6_",
+      "name": "Enduring Debilitation",
+      "path": "resources/feat_enduring_debilitation_aoa6.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_apex_companion__aoa6_",
+      "name": "Apex Companion",
+      "path": "resources/feat_apex_companion_aoa6.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "belmazog__aoa2_",
+      "name": "Belmazog",
+      "path": "resources/monster_belmazog_aoa2.rpg",
+      "updated_at": "2026-04-15T14:12:58.325305"
+    },
+    {
+      "id": "feat_invulnerable_juggernaut__aoa6_",
+      "name": "Invulnerable Juggernaut",
+      "path": "resources/feat_invulnerable_juggernaut_aoa6.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_relentless_disarm__aoa5_",
+      "name": "Relentless Disarm",
+      "path": "resources/feat_relentless_disarm_aoa5.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "eclipse__aoa2_",
+      "name": "Eclipse",
+      "path": "resources/item_eclipse_aoa2.rpg",
+      "updated_at": "2026-04-20T18:19:33.433212+00:00"
+    },
+    {
+      "id": "feat_know_the_beat__aoa5_",
+      "name": "Know the Beat",
+      "path": "resources/feat_know_the_beat_aoa5.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "tixitog__aoa1_",
+      "name": "Tixitog",
+      "path": "resources/monster_tixitog_aoa1.rpg",
+      "updated_at": "2026-04-15T14:12:58.152385"
+    },
+    {
+      "id": "mercenary_sailor__aoa3_",
+      "name": "Mercenary Sailor",
+      "path": "resources/monster_mercenary_sailor_aoa3.rpg",
+      "updated_at": "2026-04-15T14:12:58.503190"
+    },
+    {
+      "id": "guiding_chisel__aoa4_",
+      "name": "Guiding Chisel",
+      "path": "resources/item_guiding_chisel_aoa4.rpg",
+      "updated_at": "2026-04-20T18:19:33.439943+00:00"
+    },
+    {
+      "id": "feat_crystal_keeper_dedication__aoa4_",
+      "name": "Crystal Keeper Dedication",
+      "path": "resources/feat_crystal_keeper_dedication_aoa4.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "orb_shard__aoa6_",
+      "name": "Orb Shard",
+      "path": "resources/item_orb_shard_aoa6.rpg",
+      "updated_at": "2026-04-20T18:19:33.448942+00:00"
+    },
+    {
+      "id": "feat_crystal_ward_spells__aoa4_",
+      "name": "Crystal Ward Spells",
+      "path": "resources/feat_crystal_ward_spells_aoa4.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "talamira__aoa4_",
+      "name": "Talamira",
+      "path": "resources/monster_talamira_aoa4.rpg",
+      "updated_at": "2026-04-15T14:12:58.687925"
+    },
+    {
+      "id": "grippli_greenspeaker__aoa2_",
+      "name": "Grippli Greenspeaker",
+      "path": "resources/monster_grippli_greenspeaker_aoa2.rpg",
+      "updated_at": "2026-04-15T14:12:58.325305"
+    },
+    {
+      "id": "scarlet_triad_enforcer__aoa5_",
+      "name": "Scarlet Triad Enforcer",
+      "path": "resources/monster_scarlet_triad_enforcer_aoa5.rpg",
+      "updated_at": "2026-04-15T14:12:58.873049"
+    },
+    {
+      "id": "warbal_bumblebrasher__aoa1_",
+      "name": "Warbal Bumblebrasher",
+      "path": "resources/monster_warbal_bumblebrasher_aoa1.rpg",
+      "updated_at": "2026-04-15T14:12:58.152385"
+    },
+    {
+      "id": "ingnovims_assistant__aoa6_",
+      "name": "Ingnovim's Assistant",
+      "path": "resources/monster_ingnovim_s_assistant_aoa6.rpg",
+      "updated_at": "2026-04-15T14:12:59.049644"
+    },
+    {
+      "id": "ilgreth__aoa6_",
+      "name": "Ilgreth",
+      "path": "resources/monster_ilgreth_aoa6.rpg",
+      "updated_at": "2026-04-15T14:12:59.049644"
+    },
+    {
+      "id": "dreamstone_cursed__aoa3_",
+      "name": "Dreamstone, Cursed",
+      "path": "resources/item_dreamstone,_cursed_aoa3.rpg",
+      "updated_at": "2026-04-20T18:19:33.436344+00:00"
+    },
+    {
+      "id": "mage_bane__aoa5_",
+      "name": "Mage Bane",
+      "path": "resources/item_mage_bane_aoa5.rpg",
+      "updated_at": "2026-04-20T18:19:33.444344+00:00"
+    },
+    {
+      "id": "local_scion__aoa0_",
+      "name": "Local Scion",
+      "path": "resources/background_local_scion_aoa0.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "veshumirix__aoa4_",
+      "name": "Veshumirix",
+      "path": "resources/monster_veshumirix_aoa4.rpg",
+      "updated_at": "2026-04-15T14:12:58.687925"
+    },
+    {
+      "id": "weeping_midnight__aoa5_",
+      "name": "Weeping Midnight",
+      "path": "resources/item_weeping_midnight_aoa5.rpg",
+      "updated_at": "2026-04-20T18:19:33.447814+00:00"
+    },
+    {
+      "id": "feat_emblazon_divinity__aoa6_",
+      "name": "Emblazon Divinity",
+      "path": "resources/feat_emblazon_divinity_aoa6.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_practiced_guidance__aoa3_",
+      "name": "Practiced Guidance",
+      "path": "resources/feat_practiced_guidance_aoa3.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "aoa2",
+      "name": "source_aoa2",
+      "path": "resources/source_source_aoa2.rpg",
+      "updated_at": "2026-03-23T01:11:35.851311"
+    },
+    {
+      "id": "aoa3",
+      "name": "source_aoa3",
+      "path": "resources/source_source_aoa3.rpg",
+      "updated_at": "2026-03-23T01:11:35.851311"
+    },
+    {
+      "id": "feat_tiller_s_aid__aoa3_",
+      "name": "Tiller's Aid",
+      "path": "resources/feat_tiller_s_aid_aoa3.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "blood_boar__aoa3_",
+      "name": "Blood Boar",
+      "path": "resources/monster_blood_boar_aoa3.rpg",
+      "updated_at": "2026-04-15T14:12:58.503190"
+    },
+    {
+      "id": "practice_makes_perfect__aoa4_",
+      "name": "Practice Makes Perfect",
+      "path": "resources/spell_practice_makes_perfect_aoa4.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "dreamstone__aoa3_",
+      "name": "Dreamstone",
+      "path": "resources/item_dreamstone_aoa3.rpg",
+      "updated_at": "2026-04-20T18:19:33.435683+00:00"
+    },
+    {
+      "id": "spiritual_anamnesis__aoa3_",
+      "name": "Spiritual Anamnesis",
+      "path": "resources/spell_spiritual_anamnesis_aoa3.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "feat_song_of_the_fallen__aoa6_",
+      "name": "Song of the Fallen",
+      "path": "resources/feat_song_of_the_fallen_aoa6.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "emancipated__aoa0_",
+      "name": "Emancipated",
+      "path": "resources/background_emancipated_aoa0.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "falrok__aoa4_",
+      "name": "Falrok",
+      "path": "resources/monster_falrok_aoa4.rpg",
+      "updated_at": "2026-04-15T14:12:58.687925"
+    },
+    {
+      "id": "venak__aoa1_",
+      "name": "Venak",
+      "path": "resources/monster_venak_aoa1.rpg",
+      "updated_at": "2026-04-15T14:12:58.152385"
+    },
+    {
+      "id": "song_of_the_fallen__aoa6_",
+      "name": "Song of the Fallen",
+      "path": "resources/spell_song_of_the_fallen_aoa6.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "jahsi__aoa2_",
+      "name": "Jahsi",
+      "path": "resources/monster_jahsi_aoa2.rpg",
+      "updated_at": "2026-04-15T14:12:58.325305"
+    },
+    {
+      "id": "emperor_bird__aoa1_",
+      "name": "Emperor Bird",
+      "path": "resources/monster_emperor_bird_aoa1.rpg",
+      "updated_at": "2026-04-15T14:12:58.152385"
+    },
+    {
+      "id": "heuberk_thropp__aoa3_",
+      "name": "Heuberk Thropp",
+      "path": "resources/monster_heuberk_thropp_aoa3.rpg",
+      "updated_at": "2026-04-15T14:12:58.503190"
+    },
+    {
+      "id": "dragonshard_guardian__aoa6_",
+      "name": "Dragonshard Guardian",
+      "path": "resources/monster_dragonshard_guardian_aoa6.rpg",
+      "updated_at": "2026-04-15T14:12:59.049644"
+    },
+    {
+      "id": "jaggaki__aoa2_",
+      "name": "Jaggaki",
+      "path": "resources/monster_jaggaki_aoa2.rpg",
+      "updated_at": "2026-04-15T14:12:58.503190"
+    },
+    {
+      "id": "ghastly_bear__aoa3_",
+      "name": "Ghastly Bear",
+      "path": "resources/monster_ghastly_bear_aoa3.rpg",
+      "updated_at": "2026-04-15T14:12:58.503190"
+    },
+    {
+      "id": "bountiful_cauldron__aoa3_",
+      "name": "Bountiful Cauldron",
+      "path": "resources/item_bountiful_cauldron_aoa3.rpg",
+      "updated_at": "2026-04-20T18:19:33.434765+00:00"
+    },
+    {
+      "id": "ingnovim_tluss__aoa6_",
+      "name": "Ingnovim Tluss",
+      "path": "resources/monster_ingnovim_tluss_aoa6.rpg",
+      "updated_at": "2026-04-15T14:12:59.049644"
+    },
+    {
+      "id": "hermean_heritor__aoa6_",
+      "name": "Hermean Heritor",
+      "path": "resources/background_hermean_heritor_aoa6.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "thea__aoa4_",
+      "name": "Thea",
+      "path": "resources/monster_thea_aoa4.rpg",
+      "updated_at": "2026-04-15T14:12:58.687925"
+    },
+    {
+      "id": "nketiah__aoa2_",
+      "name": "Nketiah",
+      "path": "resources/monster_nketiah_aoa2.rpg",
+      "updated_at": "2026-04-15T14:12:58.325305"
+    },
+    {
+      "id": "gerhard_pendergrast__aoa2_",
+      "name": "Gerhard Pendergrast",
+      "path": "resources/monster_gerhard_pendergrast_aoa2.rpg",
+      "updated_at": "2026-04-15T14:12:58.325305"
+    },
+    {
+      "id": "zephyr_guard__aoa5_",
+      "name": "Zephyr Guard",
+      "path": "resources/archetype_zephyr_guard_aoa5.rpg",
+      "updated_at": "2026-04-20T18:20:02.406153+00:00"
+    },
+    {
+      "id": "returning_descendant__aoa0_",
+      "name": "Returning Descendant",
+      "path": "resources/background_returning_descendant_aoa0.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "dmiri_yoltosha__aoa1_",
+      "name": "Dmiri Yoltosha",
+      "path": "resources/monster_dmiri_yoltosha_aoa1.rpg",
+      "updated_at": "2026-04-15T14:12:58.152385"
+    },
+    {
+      "id": "deculi__aoa4_",
+      "name": "Deculi",
+      "path": "resources/monster_deculi_aoa4.rpg",
+      "updated_at": "2026-04-15T14:12:58.687925"
+    },
+    {
+      "id": "accursed_forge_spurned__aoa4_",
+      "name": "Accursed Forge-spurned",
+      "path": "resources/monster_accursed_forge_spurned_aoa4.rpg",
+      "updated_at": "2026-04-15T14:12:58.687925"
+    },
+    {
+      "id": "isolation_draught__aoa5_",
+      "name": "Isolation Draught",
+      "path": "resources/item_isolation_draught_aoa5.rpg",
+      "updated_at": "2026-04-20T18:19:33.443901+00:00"
+    },
+    {
+      "id": "dragon_scholar__aoa0_",
+      "name": "Dragon Scholar",
+      "path": "resources/background_dragon_scholar_aoa0.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "rock_braced__aoa4_",
+      "name": "Rock-braced",
+      "path": "resources/item_rock_braced_aoa4.rpg",
+      "updated_at": "2026-04-20T18:19:33.441040+00:00"
+    }
+  ]
+}

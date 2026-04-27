@@ -1,0 +1,20 @@
+{
+  "pack": {
+    "key": "pf2e-src-aoa",
+    "title": "PF2e Source Bundle: AOA",
+    "description": "PF2e source-series bundle for Age of Ashes Player's Guide, Age of Ashes #1: Hellknight Hill, Age of Ashes #2: Cult of Cinders, Age of Ashes #3: Tomorrow Must Burn, Age of Ashes #4: Fires of the Haunted City, Age of Ashes #5: Against the Scarlet Triad, Age of Ashes #6: Broken Promises.",
+    "sources": [
+      "aoa0",
+      "aoa1",
+      "aoa2",
+      "aoa3",
+      "aoa4",
+      "aoa5",
+      "aoa6"
+    ]
+  },
+  "counts": {
+    "resource_instances": 197,
+    "source_instances": 7
+  }
+}
